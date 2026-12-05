@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ankit Pandey. I build products. Life? Still in debugging mode." width="100%">
+  <img src="banner.svg" alt="Ankit Pandey. I build products. Life? Still in debugging mode." width="100%">
 </p>
 
 <p align="center"><b>Software engineer shipping projects at light velocity.</b></p>
@@ -11,7 +11,7 @@
   <a href="mailto:ankit1pandey11@gmail.com">Mail</a>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
 ## Focus
 
@@ -28,7 +28,7 @@ in training   C++ data structures and algorithms
 in flight     Rust/Tauri desktop tools, realtime web products
 ```
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
 ## Projects
 
@@ -107,14 +107,14 @@ stack     Next.js, TypeScript, Tailwind
 
 [Live](https://ipwala.vercel.app/) · [Source](https://github.com/ankitpandey1900/ipwala)
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
 ## Toolchain
 
 <p align="center">
-  <img src="assets/toolchain.svg" alt="Toolchain as a solar system: desktop, frontend, data and language orbits" width="100%">
+  <img src="toolchain.svg" alt="Toolchain as a solar system: desktop, frontend, data and language orbits" width="100%">
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
 <p align="center"><sub>I build products. Life? Still in debugging mode.</sub></p>
