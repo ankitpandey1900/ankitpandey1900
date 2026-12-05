@@ -56,7 +56,7 @@ ui        React 18, TypeScript, Vite, Tailwind, Radix UI,
 tests     cargo test --workspace --locked, Vitest, React Testing Library
 ```
 
-[Live](https://buildbuddy-website.vercel.app/) · [Source](https://github.com/ankitpandey1900/BuildBuddy)
+[Site](https://buildbuddy-website.vercel.app/) · [Source](https://github.com/ankitpandey1900/BuildBuddy)
 
 ### ByteMap
 
@@ -73,7 +73,7 @@ delete    path-validated, rechecked against scan snapshot,
 stack     Tauri 2, Rust, React, TypeScript, Tailwind
 ```
 
-[Live](https://bytemap.alltracker.online/) · [Source](https://github.com/ankitpandey1900/ByteMap)
+[Download](https://bytemap.alltracker.online/) · [Source](https://github.com/ankitpandey1900/ByteMap)
 
 ### AllTracker
 
