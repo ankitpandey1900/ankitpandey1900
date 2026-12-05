@@ -12,7 +12,7 @@ full stack, ai integration where it earns its place
 
 $ cat status.txt
 current: C++ DSA
-shipping: desktop tools (rust/tauri), realtime backends (supabase)
+shipping: desktop tools (rust/tauri), realtime backends 
 ```
 
 ## contact
@@ -31,6 +31,7 @@ lang      rust, typescript, javascript, python, c++
 data      sqlite (fts5), postgres, mongodb, prisma, supabase
 frontend  react, next.js, tailwind
 desktop   tauri 2
+tools     claude code, codex, antigravity, grokbuild
 vcs       git
 ```
 
