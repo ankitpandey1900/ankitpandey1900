@@ -2,119 +2,117 @@
   <img src="banner.svg" alt="Ankit Pandey. I build products. Life? Still in debugging mode." width="100%">
 </p>
 
-<p align="center"><b>Software engineer shipping projects at light velocity.</b></p>
-
 <p align="center">
-  <a href="https://ankitpandey19.vercel.app/">Web</a> ·
-  <a href="https://www.linkedin.com/in/ankitpandey1900/">LinkedIn</a> ·
-  <a href="https://x.com/ankitpandey190">X</a> ·
+  <a href="https://ankitpandey19.vercel.app/">Web</a> /
+  <a href="https://www.linkedin.com/in/ankitpandey1900/">LinkedIn</a> /
+  <a href="https://x.com/ankitpandey190">X</a> /
   <a href="mailto:ankit1pandey11@gmail.com">Mail</a>
 </p>
-
-<img src="divider.svg" alt="" width="100%">
 
 ## Focus
 
 ```
-backend engineering      data models, realtime systems, APIs
-system architecture      local-first, concurrent, fail-safe by design
-product design           simple surface, rigorous core
-full-stack execution     one engineer, idea to production
-ai integration           where it improves the product, not as decoration
+01  BACKEND        data models, realtime systems, APIs
+02  ARCHITECTURE   local-first, concurrent, fail-safe by design
+03  DESIGN         simple surface, rigorous core
+04  FULL-STACK     one engineer, idea to production
+05  AI             where it improves the product, not as decoration
 ```
 
 ```
-in training   C++ data structures and algorithms
-in flight     Rust/Tauri desktop tools, realtime web products
+NOW        C++ data structures and algorithms
+SHIPPING   rust/tauri desktop tools, realtime web products
 ```
-
-<img src="divider.svg" alt="" width="100%">
 
 ## Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **BuildBuddy** | Offline codebase mapping and static analysis | Rust, Tauri 2, tree-sitter, SQLite FTS5 |
-| **ByteMap** | Disk analyzer with duplicate detection | Rust, Tauri 2, BLAKE3 |
-| **AllTracker** | Realtime focus leaderboard | TypeScript, Supabase |
-| **Tallymate** | Finance and bill splitting | Next.js, Prisma |
-| **IPWala** | DNS lookup toolkit | Next.js, TypeScript |
+```
+BuildBuddy   offline codebase mapping and static analysis
+ByteMap      disk analyzer with duplicate detection
+AllTracker   realtime focus leaderboard
+Tallymate    finance and bill splitting
+IPWala       DNS lookup toolkit
+```
 
 ### BuildBuddy
 
 Scans a local repository into a SQLite database. Fully offline.
 
 ```
-pipeline  walk -> parse -> extract -> index -> ui
-output    files, symbols, call graphs, API routes, DB tables, static findings
-storage   local SQLite (rusqlite, FTS5)
-parsing   tree-sitter: TypeScript/TSX, Python, Go
-core      buildbuddy-core (Rust 2021): blake3, rayon, ignore, walkdir
-shell     Tauri 2, strict local CSP, native dialogs
-ui        React 18, TypeScript, Vite, Tailwind, Radix UI,
-          TanStack Table/Virtual, CodeMirror 6, Mermaid
-tests     cargo test --workspace --locked, Vitest, React Testing Library
+PIPELINE   walk -> parse -> extract -> index -> ui
+OUTPUT     files, symbols, call graphs, API routes, DB tables, static findings
+STORAGE    local SQLite (rusqlite, FTS5)
+PARSING    tree-sitter: TypeScript/TSX, Python, Go
+CORE       buildbuddy-core (Rust 2021): blake3, rayon, ignore, walkdir
+SHELL      Tauri 2, strict local CSP, native dialogs
+UI         React 18, TypeScript, Vite, Tailwind, Radix UI,
+           TanStack Table/Virtual, CodeMirror 6, Mermaid
+TESTS      cargo test --workspace --locked, Vitest, React Testing Library
+NETWORK    none required
 ```
 
-[Site](https://buildbuddy-website.vercel.app/) · [Source](https://github.com/ankitpandey1900/BuildBuddy)
+[Site](https://buildbuddy-website.vercel.app/) / [Source](https://github.com/ankitpandey1900/BuildBuddy)
 
 ### ByteMap
 
 Shows where the storage went.
 
 ```
-pipeline  scan -> treemap -> dedup -> delete
-scan      native Rust threads
-render    interactive squarified treemap
-dedup     3-stage BLAKE3 pipeline
-state     in-memory only: no database, no telemetry
-delete    path-validated, rechecked against scan snapshot,
-          then moved to Recycle Bin
-stack     Tauri 2, Rust, React, TypeScript, Tailwind
+PIPELINE   scan -> treemap -> dedup -> delete
+SCAN       native Rust threads
+RENDER     interactive squarified treemap
+DEDUP      3-stage BLAKE3 pipeline
+STATE      in-memory only: no database, no telemetry
+DELETE     path-validated, rechecked against scan snapshot,
+           then moved to Recycle Bin
+STACK      Tauri 2, Rust, React, TypeScript, Tailwind
 ```
 
-[Download](https://bytemap.alltracker.online/) · [Source](https://github.com/ankitpandey1900/ByteMap)
+[Download](https://bytemap.alltracker.online/) / [Source](https://github.com/ankitpandey1900/ByteMap)
 
 ### AllTracker
 
 Focus sessions, streaks, and a live leaderboard.
 
 ```
-sync      realtime subscriptions (push, not poll)
-stack     TypeScript, Supabase, Vite
+SYNC       realtime subscriptions (push, not poll)
+STACK      TypeScript, Supabase, Vite
 ```
 
-[Live](https://www.alltracker.online/) · [Source](https://github.com/ankitpandey1900/AllTracker)
+[Live](https://www.alltracker.online/) / [Source](https://github.com/ankitpandey1900/AllTracker)
 
 ### Tallymate
 
 Expenses, income, debts, budgets, bill splitting, who-owes-whom.
 
 ```
-design    schema first, UI second
-stack     Next.js, TypeScript, Prisma, Better-Auth
+DESIGN     schema first, UI second
+STACK      Next.js, TypeScript, Prisma, Better-Auth
 ```
 
-[Live](https://tallymate.alltracker.online/) · [Source](https://github.com/ankitpandey1900/tallymate)
+[Live](https://tallymate.alltracker.online/) / [Source](https://github.com/ankitpandey1900/tallymate)
 
 ### IPWala
 
 DNS lookup for A, MX, TXT, CNAME and other records. Built against the protocol, not just to display API output.
 
 ```
-stack     Next.js, TypeScript, Tailwind
+STACK      Next.js, TypeScript, Tailwind
 ```
 
-[Live](https://ipwala.vercel.app/) · [Source](https://github.com/ankitpandey1900/ipwala)
-
-<img src="divider.svg" alt="" width="100%">
+[Live](https://ipwala.vercel.app/) / [Source](https://github.com/ankitpandey1900/ipwala)
 
 ## Toolchain
 
 <p align="center">
-  <img src="toolchain.svg" alt="Toolchain as a solar system: desktop, frontend, data and language orbits" width="100%">
+  <img src="toolchain.svg" alt="Toolchain. Languages: Rust, TypeScript, JavaScript, Python, C++. Data: SQLite, Postgres, MongoDB, Prisma, Supabase. Frontend: React, Next.js, Tailwind. Desktop: Tauri 2. Tools: Git. AI tools: Claude Code, Codex, Antigravity, Grokbuild." width="100%">
 </p>
 
-<img src="divider.svg" alt="" width="100%">
+## Contact
 
-<p align="center"><sub>I build products. Life? Still in debugging mode.</sub></p>
+```
+WEB        https://ankitpandey19.vercel.app/
+LINKEDIN   https://www.linkedin.com/in/ankitpandey1900/
+X          https://x.com/ankitpandey190
+MAIL       ankit1pandey11@gmail.com
+```
